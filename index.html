@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yassin Web Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #090914;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #111122;
+        }
+
+        .logo {
+            font-size: 25px;
+            color: #a78bfa;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #17172b;
+            padding: 35px;
+            border-radius: 15px;
+            width: 260px;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #888;
+        }
+
+.card {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.04);
+    box-shadow: 0 15px 35px rgba(0, 150, 255, 0.5);
+    background: linear-gradient(135deg, #1565c0, #512da8);
+}
+body {
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.5;
+    background-image:
+        radial-gradient(2px 2px at 20px 30px, white, transparent),
+        radial-gradient(2px 2px at 100px 80px, #00aaff, transparent),
+        radial-gradient(2px 2px at 170px 150px, white, transparent),
+        radial-gradient(2px 2px at 60px 180px, #00aaff, transparent);
+    background-size: 200px 200px;
+    animation: starsMove 15s linear infinite;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes starsMove {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-200px);
+    }
+}
+.whatsapp-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 0 20px rgba(37, 211, 102, 0.6);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #25D366;
+}
+.order-btn {
+    display: inline-block;
+    background: #00c853;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.order-btn:hover {
+    background: #00e676;
+    transform: scale(1.08);
+}
+</style> 
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">YASSIN.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>We Build <span>Modern Websites</span></h1>
+
+        <p>Creative web design for modern businesses.</p>
+
+        <a href="#contact" class="btn">Get Started</a>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Beautiful and modern website designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Fast and responsive websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>Landing Pages</h3>
+                <p>Professional pages for your business.</p>
+            </div>
+        </div>
+    </section>
+<section class="portfolio" id="portfolio">
+    <h2>Our Latest Projects</h2>
+    <p>Check out some of our creative work.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Business Website</h3>
+            <p>A modern website for businesses.</p>
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600" alt="Business Website" style="width:100%; border-radius:12px;">
+
+        </div>
+
+        <div class="card">
+            <h3>Gaming Website</h3>
+            <p>A stylish website for gamers.</p>
+         <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Gaming Website" style="width:100%; border-radius:12px;">   
+        </div>
+
+        <div class="card">
+            <h3>Online Store</h3>
+            <p>A professional online shopping experience.</p>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600" alt="Online Store" style="width:100%; border-radius:12px;">
+        </div>
+
+    </div>
+</section>
+<section id="pricing" style="padding:60px 20px; text-align:center;">
+
+<h2>Our Pricing</h2>
+<p>Choose the perfect package for your business</p>
+
+<div style="display:flex; justify-content:center; flex-wrap:wrap; gap:25px; margin-top:35px;">
+
+<div class="card">
+<h3>Basic</h3>
+<h2>$75</h2>
+<p>One Page Website</p>
+<a class="order-btn" href="https://wa.me/2010107431227?"I%20want%20the%20Basic%20package%20for%20%2475>
+    Order Now
+</a>
+</div>
+
+<div class="card">
+<h3>Professional</h3>
+<h2>$150</h2>
+<p>Multi-Page Website</p>
+<p>Professional Design</p>
+<p>Animations & Effects</p>
+<a class="order-btn" href="https://wa.me/2010107431227?text=I%20want%20to%20order%20the%20Professional%20Package" target="_blank">
+Order Now
+</a>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<h2>$300</h2>
+<p>Online Store</p>
+<p>Custom Design</p>
+<p>Shopping Cart</p>
+<a class="order-btn" href="https://wa.me/2010107431227?text=I%20want%20to%20order%20the%20Premium%20Package" target="_blank">
+Order Now
+</a>
+</div>
+
+</div>
+</section>
+    <footer id="contact">
+        Contact us: hello@yassin.com
+        <p>
+  <a href="mailto:hello@yassin.com">
+    Contact Me Now
+  </a>
+</p>
+<p>
+<a href="https://wa.me/201017431227" target="_blank">
+Chat With Me on WhatsApp
+</a>
+</p>
+        <p>© 2026 Yassin Web Studio</p>
+    </footer>
+<a href="https://wa.me/201017431227"
+   class="whatsapp-btn"
+   target="_blank">
+   WhatsApp Chat
+</a>
+</body>
+</html>
